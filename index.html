@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
 <title>Nurlubek Tussupov portfolio</title>
-<meta name="claude:search" content="Portfolio of a Senior QA Automation Engineer. The hero shows a Playwright test typing itself out and running green across five browsers; below are a case study with problem, approach and results, services, experience, education, toolkit and contacts. Quiet console style: charcoal or white page, Geist type, one green accent for passing tests, switchable between English, Russian and Kazakh.">
+<meta name="claude:search" content="Portfolio of a Senior QA Automation Engineer. The hero shows a Playwright test typing itself out and running green across five browsers; below are case studies (a postal super app and this site) with problem, approach and results, services, experience, education, toolkit and contacts. Quiet console style: charcoal or white page, Geist type, one green accent for passing tests, switchable between English, Russian and Kazakh.">
 <meta name="description" content="Nurlubek Tussupov, Senior QA Automation Engineer in Astana. Playwright test automation in TypeScript and Python that runs on every pull request.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -139,7 +139,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
  .rows li,.tk li{grid-template-columns:minmax(0,1fr)}
  .figs{grid-template-columns:minmax(0,1fr)}
  .figs div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
- .figs div{grid-template-columns:3ch minmax(0,1fr);align-items:baseline;gap:16px;padding:16px 0}
+ .figs div{grid-template-columns:96px minmax(0,1fr);align-items:baseline;gap:16px;padding:16px 0}
  .ways{grid-template-columns:minmax(0,1fr)}
  .ways>div+div{padding-left:0;border-left:0}
 }
@@ -192,6 +192,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   <div class="wrap sg">
    <div class="hd r"><h2 data-i="w_t">Work</h2><p class="mute" data-i="w_p">Each write-up covers the problem, what I automated and what changed.</p></div>
    <div>
+    <article class="case r">
+     <div class="meta"><span>Kazpost Digital</span><span>QA Lead</span><span data-i="c3pl">iOS, Android, web</span></div>
+     <h3 data-i="c3t">The Qazpost super app, from the rebrand up</h3>
+     <div class="figs">
+      <div><b>&gt;50%</b><span data-i="g31">of all tests automated</span></div>
+      <div><b>3</b><span data-i="g32">platforms: iOS, Android, web</span></div>
+      <div><b>5</b><span data-i="g33">kinds of testing: regression, load, security, API, UI/UX</span></div>
+     </div>
+     <div class="cols">
+      <div><h4 data-i="lb1">Problem</h4><p data-i="c3a">Kazpost was rebranding as Qazpost and launching a new super app on iOS, Android and the web at the same time. Testing had to start from nothing.</p></div>
+      <div><h4 data-i="lb4">What I did</h4><p data-i="c3b">I joined at the very start of the rebrand and built the automation from scratch: regression runs, API tests, load and penetration testing, and UI/UX checks across all three platforms.</p></div>
+      <div><h4 data-i="lb5">Result</h4><p data-i="c3c">More than half of all tests were automated and run as part of regular regression on iOS, Android and the web.</p></div>
+     </div>
+     <a class="more ul" href="https://qazpost.kz" target="_blank" rel="noopener"><span>qazpost.kz</span><span class="arrow" aria-hidden="true">↗</span></a>
+    </article>
     <article class="case r">
      <div class="meta"><span>2026</span><span>Playwright · TypeScript · GitHub Actions</span><span data-i="c1m">In progress</span></div>
      <h3 data-i="c1t">This site, tested in public</h3>
@@ -270,6 +285,7 @@ const D={
   c1:"Написать в Telegram",c2:"Смотреть работы",rp:"Запустить снова",
   tcap:"Тест Playwright для этого сайта сам набирается и проходит в Chromium, Firefox, WebKit, на Pixel 7 и iPhone 14.",
   w_t:"Работы",w_p:"В каждом разборе — задача, что я автоматизировал и что изменилось.",
+  c3pl:"iOS, Android, веб",c3t:"Суперприложение Qazpost — с самого ребрендинга",g31:"всех тестов автоматизировано",g32:"платформы: iOS, Android, веб",g33:"видов тестирования: регресс, нагрузка, безопасность, API, UI/UX",lb4:"Что я сделал",lb5:"Результат",c3a:"Казпочта проходила ребрендинг в Qazpost и одновременно запускала новое суперприложение для iOS, Android и веба. Тестирование нужно было строить с нуля.",c3b:"Я подключился в самом начале ребрендинга и построил автоматизацию с нуля: регрессионные прогоны, тесты API, нагрузочное тестирование и пентест, проверки UI/UX на всех трёх платформах.",c3c:"Более половины всех тестов автоматизированы и входят в регулярные регрессионные прогоны на iOS, Android и вебе.",
   c1m:"В работе",c1t:"Этот сайт, протестированный публично",
   fg1:"браузеров и устройств за прогон",fg2:"языка проверяется",fg3:"реальные ошибки на iPhone",
   lb1:"Задача",lb2:"Что автоматизирую",lb3:"Результат на сегодня",
@@ -288,6 +304,7 @@ const D={
   c1:"Telegram-ға жазу",c2:"Жұмыстарды көру",rp:"Қайта іске қосу",
   tcap:"Осы сайтқа арналған Playwright тесті өздігінен терілеп, Chromium, Firefox, WebKit, Pixel 7 және iPhone 14-те өтеді.",
   w_t:"Жұмыстар",w_p:"Әр талдауда: міндет, не автоматтандырдым және не өзгерді.",
+  c3pl:"iOS, Android, веб",c3t:"Qazpost суперқосымшасы — ребрендингтің басынан",g31:"барлық тесттен автоматтандырылды",g32:"платформа: iOS, Android, веб",g33:"тестілеу түрі: регрессия, жүктеме, қауіпсіздік, API, UI/UX",lb4:"Не істедім",lb5:"Нәтиже",c3a:"Қазпошта Qazpost болып ребрендингтен өтіп, бір мезгілде iOS, Android және веб үшін жаңа суперқосымша іске қосты. Тестілеуді нөлден құру керек болды.",c3b:"Ребрендингтің ең басында қосылып, автоматтандыруды нөлден құрдым: регрессиялық іске қосулар, API тесттері, жүктеме және ену (pentest) тестілеуі, үш платформада да UI/UX тексерулері.",c3c:"Барлық тесттің жартысынан көбі автоматтандырылып, iOS, Android және вебтегі тұрақты регрессиялық іске қосуларға енді.",
   c1m:"Жұмыс үстінде",c1t:"Осы сайт, ашық түрде тестіленген",
   fg1:"бір іске қосудағы браузер мен құрылғы",fg2:"тіл тексеріледі",fg3:"iPhone-дағы нақты қате",
   lb1:"Міндет",lb2:"Не автоматтандырамын",lb3:"Қазіргі нәтиже",
