@@ -2,7 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
 <title>Nurlubek Tussupov portfolio</title>
 <meta name="claude:search" content="Portfolio website of a Senior QA Automation Engineer offering test automation services. Visitors read about Playwright, API and CI test automation services, browse a toolkit of QA tools, see experience and education, and find email, Telegram and Instagram contacts. Bold yellow, black and white poster style with a drawn browser running automated tests, switchable between English, Russian and Kazakh.">
 <meta name="description" content="Nurlubek Tussupov, Senior QA Automation Engineer in Astana, Kazakhstan. Playwright test automation in TypeScript and Python for web apps and APIs.">
@@ -12,10 +14,10 @@
 <style>
 :root{color-scheme:light dark;
  --bg:light-dark(#ffffff,#0b0b0b);--ink:light-dark(#0b0b0b,#f4f4f0);--soft:light-dark(#4b4b4b,#b5b5ad);
- --y:#ffd60a;--blk:#0b0b0b;--dark:light-dark(#0b0b0b,#161616);--card:light-dark(#ffffff,#121212);--line:light-dark(#0b0b0b,#3a3a36)}
+ --y:#ffd60a;--gx:max(5vw,16px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));--hh:76px;--blk:#0b0b0b;--dark:light-dark(#0b0b0b,#161616);--card:light-dark(#ffffff,#121212);--line:light-dark(#0b0b0b,#3a3a36)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + env(safe-area-inset-top,0px))}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 h1,h2,h3{font-family:Unbounded,Inter,system-ui,sans-serif;line-height:1.05;margin:0;font-weight:800}
@@ -23,7 +25,7 @@ h1{font-size:clamp(38px,5.6vw,60px);letter-spacing:-.02em}
 h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.015em}
 h3{font-size:19px;line-height:1.25;font-weight:600}
 p{margin:0}
-.band{padding-block:clamp(44px,6vw,92px);padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(44px,6vw,92px);padding-inline:var(--gx)}
 .wrap{max-width:1240px;margin:0 auto}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border:3px solid var(--blk);border-radius:12px;text-decoration:none;background:var(--blk);color:var(--y);cursor:pointer;font:700 17px/1 Inter,sans-serif;box-shadow:5px 5px 0 var(--y);transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--y)}
@@ -32,8 +34,10 @@ p{margin:0}
 :focus-visible{outline:3px solid #ff3d00;outline-offset:3px}
 
 /* nav */
-header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--line)}
-nav{display:flex;align-items:center;gap:10px 16px;max-width:1240px;margin:0 auto;padding:10px max(5vw,16px);flex-wrap:wrap}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+/* solid fill above the header, so nothing shows through behind Safari's status/address bar */
+header::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:100vh;background:var(--bg);pointer-events:none}
+nav{display:flex;align-items:center;gap:10px 16px;max-width:1240px;margin:0 auto;padding:10px var(--gx);flex-wrap:wrap}
 .logo{font:800 17px/1 Unbounded,sans-serif;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
 .logo i{width:30px;height:30px;border-radius:8px;background:var(--y);border:3px solid var(--blk);display:grid;place-items:center;font-style:normal;font-size:12px;color:var(--blk)}
 nav ul{display:flex;gap:8px;list-style:none;margin:0;padding:2px;overflow-x:auto;scrollbar-width:none}
@@ -47,7 +51,7 @@ nav ul a:hover,nav ul a:focus-visible{background:var(--y);color:var(--blk);borde
 
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-bottom:3px solid var(--line)}
-.hero .txt{padding:clamp(36px,6vw,84px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:20px}
+.hero .txt{padding:clamp(36px,6vw,84px) var(--gx);display:flex;flex-direction:column;justify-content:center;gap:20px}
 .role{font-weight:700;font-size:16px}
 .lead{font-size:19px;color:var(--soft);max-width:33em}
 .badge{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;background:var(--y);color:var(--blk);padding:6px 14px;border-radius:999px;border:2px solid var(--blk)}
@@ -59,7 +63,7 @@ nav ul a:hover,nav ul a:focus-visible{background:var(--y);color:var(--blk);borde
 
 /* facts */
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--y);color:var(--blk);border-bottom:3px solid var(--line)}
-.facts div{padding:26px max(4vw,16px);border-right:3px solid var(--blk)}
+.facts div{padding:26px var(--gx);border-right:3px solid var(--blk)}
 .facts div:last-child{border-right:0}
 .facts b{display:block;font:800 clamp(20px,2.2vw,26px)/1.15 Unbounded,sans-serif;margin-bottom:6px}
 .facts span{font-size:15px;font-weight:500}
@@ -121,7 +125,7 @@ nav ul a:hover,nav ul a:focus-visible{background:var(--y);color:var(--blk);borde
 .soc svg{width:28px;height:28px;flex:none}
 .soc small{display:block;font-weight:500;font-size:13px;color:#4b4b4b}
 @media(max-width:420px){.soc{grid-template-columns:minmax(0,1fr)}}
-footer{background:var(--blk);color:#f4f4f0;padding:22px max(5vw,16px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px}
+footer{background:var(--blk);color:#f4f4f0;padding:22px var(--gx);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px}
 
 @media(max-width:960px){.svc,.tg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){
@@ -132,10 +136,11 @@ footer{background:var(--blk);color:#f4f4f0;padding:22px max(5vw,16px);display:fl
 @media(max-width:600px){
  .svc,.tg,.facts,.steps{grid-template-columns:minmax(0,1fr)}
  .facts div{border-right:0;border-bottom:3px solid var(--blk)}.facts div:last-child{border-bottom:0}
+ :root{--hh:124px}
  nav{gap:10px}
  .logo{font-size:14px;gap:8px}.logo i{width:26px;height:26px;font-size:11px}
  .lang button{min-width:40px;min-height:38px;font-size:13px}
- nav ul{order:3;width:calc(100% + 2*max(5vw,16px));margin-inline:calc(-1*max(5vw,16px));padding:2px max(5vw,16px) 4px}
+ nav ul{order:3;width:calc(100% + 2*var(--gx));margin-inline:calc(-1*var(--gx));padding:2px var(--gx) 4px}
  nav ul a{min-height:40px;padding:0 12px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
