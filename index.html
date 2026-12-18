@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nurlubek Tussupov portfolio</title>
+<meta name="claude:search" content="Portfolio website of a Senior QA Automation Engineer offering test automation services. Visitors read about Playwright, API and CI test automation services, browse a toolkit of QA tools, see experience and education, and find email, Telegram and Instagram contacts. Bold yellow, black and white poster style with a drawn browser running automated tests, switchable between English, Russian and Kazakh.">
+<meta name="description" content="Nurlubek Tussupov, Senior QA Automation Engineer in Astana, Kazakhstan. Playwright test automation in TypeScript and Python for web apps and APIs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0b0b0b);--ink:light-dark(#0b0b0b,#f4f4f0);--soft:light-dark(#4b4b4b,#b5b5ad);
+ --y:#ffd60a;--blk:#0b0b0b;--dark:light-dark(#0b0b0b,#161616);--card:light-dark(#ffffff,#121212);--line:light-dark(#0b0b0b,#3a3a36)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:Unbounded,Inter,system-ui,sans-serif;line-height:1.05;margin:0;font-weight:800}
+h1{font-size:clamp(38px,5.6vw,60px);letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.015em}
+h3{font-size:19px;line-height:1.25;font-weight:600}
+p{margin:0}
+.band{padding-block:clamp(44px,6vw,92px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border:3px solid var(--blk);border-radius:12px;text-decoration:none;background:var(--blk);color:var(--y);cursor:pointer;font:700 17px/1 Inter,sans-serif;box-shadow:5px 5px 0 var(--y);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--y)}
+.btn.alt{background:var(--y);color:var(--blk);box-shadow:5px 5px 0 var(--blk)}
+.btn.alt:hover{box-shadow:3px 3px 0 var(--blk)}
+:focus-visible{outline:3px solid #ff3d00;outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--line)}
+nav{display:flex;align-items:center;gap:10px 16px;max-width:1240px;margin:0 auto;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{font:800 17px/1 Unbounded,sans-serif;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:8px;background:var(--y);border:3px solid var(--blk);display:grid;place-items:center;font-style:normal;font-size:12px;color:var(--blk)}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;overflow-x:auto}
+nav ul a{display:block;padding:10px 11px;text-decoration:none;font-weight:500;border-radius:8px;white-space:nowrap}
+nav ul a:hover{background:var(--y);color:var(--blk)}
+.lang{display:flex;border:3px solid var(--line);border-radius:10px;overflow:hidden}
+.lang button{min-width:46px;min-height:40px;border:0;background:transparent;color:var(--ink);font:700 14px Inter,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--y);color:var(--blk)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-bottom:3px solid var(--line)}
+.hero .txt{padding:clamp(36px,6vw,84px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:20px}
+.role{font-weight:700;font-size:16px}
+.lead{font-size:19px;color:var(--soft);max-width:33em}
+.badge{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;background:var(--y);color:var(--blk);padding:6px 14px;border-radius:999px;border:2px solid var(--blk)}
+.badge b{width:9px;height:9px;border-radius:50%;background:var(--blk);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:6px}
+.hero .art{background:var(--y);border-left:3px solid var(--line);display:flex;align-items:center;justify-content:center;padding:clamp(20px,4vw,48px);overflow:hidden}
+.hero svg{width:100%;max-width:620px;height:auto;display:block}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--y);color:var(--blk);border-bottom:3px solid var(--line)}
+.facts div{padding:26px max(4vw,16px);border-right:3px solid var(--blk)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(20px,2.2vw,26px)/1.15 Unbounded,sans-serif;margin-bottom:6px}
+.facts span{font-size:15px;font-weight:500}
+
+/* services */
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px 24px;flex-wrap:wrap;margin-bottom:36px}
+.head p{color:var(--soft);max-width:30em}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.svc article{border:3px solid var(--line);border-radius:16px;padding:24px;background:var(--card);display:grid;gap:10px;align-content:start}
+.svc svg{width:44px;height:44px}
+.svc p{color:var(--soft);font-size:16px}
+
+/* toolkit */
+.tools{background:var(--dark);color:#f4f4f0;border-block:3px solid var(--line)}
+.tools .head p{color:#b5b5ad}
+.tg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px}
+.tg h3{font-size:16px;color:var(--y);margin-bottom:12px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.chips li{font-size:15px;padding:5px 12px;border-radius:8px;border:2px solid #4a4a44;font-weight:500}
+.chips li.key{background:var(--y);color:var(--blk);border-color:var(--y);font-weight:700}
+
+/* experience + education */
+.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.tl{list-style:none;margin:28px 0 0;padding:0 0 0 26px;border-left:4px solid var(--ink);display:grid;gap:28px}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:-40px;top:4px;width:24px;height:24px;border-radius:50%;background:var(--bg);border:4px solid var(--ink)}
+.tl li.now::before{background:var(--y)}
+.tl h3{font-size:21px}
+.tl .co{font-weight:700;margin-top:4px}
+.tl p{color:var(--soft);font-size:16px}
+.now-tag{display:inline-block;margin-left:8px;font:700 13px Inter,sans-serif;background:var(--y);color:var(--blk);padding:2px 10px;border-radius:999px;vertical-align:middle}
+.edu{display:grid;gap:16px;margin-top:28px}
+.edu article{border:3px solid var(--line);border-radius:16px;padding:22px;background:var(--card);box-shadow:6px 6px 0 var(--y)}
+.edu b{font:800 24px/1.1 Unbounded,sans-serif;display:block;margin-bottom:8px}
+.edu p{color:var(--soft);font-size:16px}
+
+/* lab */
+.lab{border-top:3px solid var(--line)}
+.lab .box{border:3px dashed var(--line);border-radius:20px;padding:clamp(24px,4vw,44px);display:grid;gap:24px}
+.lab .lead{max-width:44em}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.steps li{background:var(--y);color:var(--blk);border-radius:12px;padding:18px;font-weight:700;position:relative;border:3px solid var(--blk)}
+.steps li:not(:last-child)::after{content:"";position:absolute;right:-14px;top:50%;width:14px;height:3px;background:var(--line)}
+.lab .badge{justify-self:start}
+
+/* contact */
+.contact{background:var(--y);color:var(--blk);border-top:3px solid var(--blk)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.contact h2{font-size:clamp(34px,5vw,58px)}
+.contact .lead{color:#2b2b2b;margin-top:18px}
+.cbox{background:#fff;color:var(--blk);border:3px solid var(--blk);border-radius:18px;padding:26px;display:grid;gap:12px;box-shadow:8px 8px 0 var(--blk)}
+.cbox small{font-size:14px;color:#4b4b4b}
+.mail{font:700 clamp(18px,2vw,22px)/1.3 Inter,sans-serif;overflow-wrap:anywhere}
+.cbox .cta .btn{box-shadow:none}
+#copied{font-size:14px;min-height:1.2em;font-weight:500}
+.soc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;border-top:2px solid #e6e6e0;padding-top:16px}
+.soc a{display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 14px;border:3px solid var(--blk);border-radius:12px;text-decoration:none;font-weight:700;overflow-wrap:anywhere}
+.soc a:hover{background:var(--y)}
+.soc svg{width:28px;height:28px;flex:none}
+.soc small{display:block;font-weight:500;font-size:13px;color:#4b4b4b}
+@media(max-width:420px){.soc{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--blk);color:#f4f4f0;padding:22px max(5vw,16px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px}
+
+@media(max-width:960px){.svc,.tg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){
+ .hero,.two,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero .art{border-left:0;border-top:3px solid var(--line)}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps li::after{display:none}
+}
+@media(max-width:600px){
+ .svc,.tg,.facts,.steps{grid-template-columns:minmax(0,1fr)}
+ .facts div{border-right:0;border-bottom:3px solid var(--blk)}.facts div:last-child{border-bottom:0}
+ nav ul{order:3;width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+ <nav>
+  <a class="logo" href="#top"><i>NT</i>Nurlubek Tussupov</a>
+  <ul>
+   <li><a href="#services" data-i="n1">Services</a></li>
+   <li><a href="#toolkit" data-i="n2">Toolkit</a></li>
+   <li><a href="#experience" data-i="n3">Experience</a></li>
+   <li><a href="#lab" data-i="n4">Blog</a></li>
+   <li><a href="#contact" data-i="n5">Contact</a></li>
+  </ul>
+  <div class="lang" role="group" aria-label="Language">
+   <button type="button" id="l-en" data-l="en" aria-pressed="true">EN</button>
+   <button type="button" id="l-ru" data-l="ru" aria-pressed="false">RU</button>
+   <button type="button" id="l-kk" data-l="kk" aria-pressed="false">KZ</button>
+  </div>
+ </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="txt">
+  <span class="badge"><b></b><span data-i="badge">Open to test automation projects</span></span>
+  <span class="role" data-i="role">Senior QA Automation Engineer · Astana, Kazakhstan</span>
+  <h1>Nurlubek Tussupov</h1>
+  <p class="lead" data-i="lead">I build fast, reliable automated tests for web apps and APIs with Playwright in TypeScript and Python. Need your regression suite automated? Let's talk.</p>
+  <div class="cta">
+   <a class="btn" href="https://t.me/Nurla91" target="_blank" rel="noopener" data-i="c1">Automate my website/application</a>
+   <a class="btn alt" href="#toolkit" data-i="c2">See my toolkit</a>
+  </div>
+ </div>
+ <div class="art" aria-hidden="true">
+  <svg viewBox="0 0 600 470" font-family="'JetBrains Mono',ui-monospace,monospace">
+   <!-- shadow -->
+   <rect x="40" y="40" width="540" height="400" rx="18" fill="#0b0b0b" opacity=".9"/>
+   <!-- window -->
+   <rect x="22" y="22" width="540" height="400" rx="18" fill="#141414" stroke="#0b0b0b" stroke-width="4"/>
+   <path d="M22 40 a18 18 0 0 1 18 -18 h504 a18 18 0 0 1 18 18 v24 h-540z" fill="#262626"/>
+   <circle cx="48" cy="43" r="7" fill="#ff5f57"/><circle cx="70" cy="43" r="7" fill="#febc2e"/><circle cx="92" cy="43" r="7" fill="#28c840"/>
+   <rect x="120" y="32" width="200" height="22" rx="6" fill="#141414"/>
+   <text x="134" y="48" font-size="12" fill="#d8d8d0">login.spec.ts</text>
+   <!-- code -->
+   <g font-size="12.5">
+    <text x="44" y="96"><tspan fill="#c792ea">import</tspan><tspan fill="#f4f4f0"> { test, expect } </tspan><tspan fill="#c792ea">from</tspan><tspan fill="#ffd60a"> '@playwright/test'</tspan></text>
+    <text x="44" y="126"><tspan fill="#82aaff">test</tspan><tspan fill="#f4f4f0">(</tspan><tspan fill="#ffd60a">'user can sign in'</tspan><tspan fill="#f4f4f0">, </tspan><tspan fill="#c792ea">async</tspan><tspan fill="#f4f4f0"> ({ page }) =&gt; {</tspan></text>
+    <text x="64" y="150"><tspan fill="#c792ea">await</tspan><tspan fill="#f4f4f0"> page.</tspan><tspan fill="#82aaff">goto</tspan><tspan fill="#f4f4f0">(</tspan><tspan fill="#ffd60a">'/login'</tspan><tspan fill="#f4f4f0">)</tspan></text>
+    <text x="64" y="174"><tspan fill="#c792ea">await</tspan><tspan fill="#f4f4f0"> page.</tspan><tspan fill="#82aaff">getByLabel</tspan><tspan fill="#f4f4f0">(</tspan><tspan fill="#ffd60a">'Email'</tspan><tspan fill="#f4f4f0">).</tspan><tspan fill="#82aaff">fill</tspan><tspan fill="#f4f4f0">(user)</tspan></text>
+    <text x="64" y="198"><tspan fill="#c792ea">await</tspan><tspan fill="#f4f4f0"> page.</tspan><tspan fill="#82aaff">getByRole</tspan><tspan fill="#f4f4f0">(</tspan><tspan fill="#ffd60a">'button'</tspan><tspan fill="#f4f4f0">).</tspan><tspan fill="#82aaff">click</tspan><tspan fill="#f4f4f0">()</tspan></text>
+    <text x="64" y="222"><tspan fill="#c792ea">await</tspan><tspan fill="#f4f4f0"> </tspan><tspan fill="#82aaff">expect</tspan><tspan fill="#f4f4f0">(page).</tspan><tspan fill="#82aaff">toHaveURL</tspan><tspan fill="#f4f4f0">(</tspan><tspan fill="#ffd60a">'/home'</tspan><tspan fill="#f4f4f0">)</tspan></text>
+    <text x="44" y="246" fill="#f4f4f0">})</text>
+   </g>
+   <rect x="22" y="268" width="540" height="3" fill="#262626"/>
+   <!-- results -->
+   <g font-size="13">
+    <g transform="translate(44 296)"><circle r="9" fill="#28c840"/><path d="M-4 0 l3 3 l5 -6" stroke="#0b0b0b" stroke-width="2.5" fill="none"/><text x="20" y="5" fill="#f4f4f0">user can sign in</text><text x="470" y="5" fill="#8a8a82" text-anchor="end">1.2s</text></g>
+    <g transform="translate(44 326)"><circle r="9" fill="#28c840"/><path d="M-4 0 l3 3 l5 -6" stroke="#0b0b0b" stroke-width="2.5" fill="none"/><text x="20" y="5" fill="#f4f4f0">cart keeps items after reload</text><text x="470" y="5" fill="#8a8a82" text-anchor="end">2.4s</text></g>
+    <g transform="translate(44 356)"><circle r="9" fill="#28c840"/><path d="M-4 0 l3 3 l5 -6" stroke="#0b0b0b" stroke-width="2.5" fill="none"/><text x="20" y="5" fill="#f4f4f0">GET /api/orders returns 200</text><text x="470" y="5" fill="#8a8a82" text-anchor="end">0.3s</text></g>
+   </g>
+   <rect x="44" y="384" width="496" height="10" rx="5" fill="#262626"/>
+   <rect x="44" y="384" width="496" height="10" rx="5" fill="#28c840"/>
+   <!-- stamp -->
+   <g transform="translate(430 12) rotate(6)">
+    <rect width="150" height="46" rx="10" fill="#ffd60a" stroke="#0b0b0b" stroke-width="4"/>
+    <text x="75" y="30" text-anchor="middle" font-family="Unbounded,Inter,sans-serif" font-weight="800" font-size="16" fill="#0b0b0b">3 passed</text>
+   </g>
+   <!-- cursor -->
+   <path d="M300 236 l0 34 l9 -8 l7 15 l7 -3 l-7 -15 l12 0z" fill="#ffffff" stroke="#0b0b0b" stroke-width="2.5" stroke-linejoin="round"/>
+  </svg>
+ </div>
+</section>
+
+<section class="facts" aria-label="At a glance">
+ <div><b data-i="f1">Senior QA Engineer</b><span data-i="f1s">currently at DataArt</span></div>
+ <div><b data-i="f2">QA Lead</b><span data-i="f2s">experience leading QA at Kazpost Digital</span></div>
+ <div><b data-i="f3">BSc in IT + MBA</b><span data-i="f3s">Malaysia and the United States</span></div>
+</section>
+
+<section class="band" id="services">
+ <div class="wrap">
+  <div class="head">
+   <h2 data-i="s_t">What I can automate for you</h2>
+   <p data-i="s_p">You focus on the product. I take care of the tests that keep it working.</p>
+  </div>
+  <div class="svc" id="svc"></div>
+ </div>
+</section>
+
+<section class="band tools" id="toolkit">
+ <div class="wrap">
+  <div class="head">
+   <h2 data-i="t_t">Toolkit</h2>
+   <p data-i="t_p">The stack I work with. My main tools are marked in yellow.</p>
+  </div>
+  <div class="tg" id="tg"></div>
+ </div>
+</section>
+
+<section class="band" id="experience">
+ <div class="wrap two">
+  <div>
+   <h2 data-i="e_t">Experience</h2>
+   <ol class="tl" id="tl"></ol>
+  </div>
+  <div>
+   <h2 data-i="ed_t">Education</h2>
+   <div class="edu" id="edu"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band lab" id="lab">
+ <div class="wrap box">
+  <span class="badge" data-i="l_s">Coming soon</span>
+  <h2 data-i="l_t">Test automation lab</h2>
+  <p class="lead" data-i="l_p">I'll take public websites and applications, automate their tests, and post each project here with the code and a write-up.</p>
+  <ol class="steps" id="steps"></ol>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div>
+   <h2 data-i="ct_t">Want your tests automated?</h2>
+   <p class="lead" data-i="ct_p">Tell me about your app or service, and I'll suggest what to automate first.</p>
+  </div>
+  <div class="cbox">
+   <small>Email</small>
+   <span class="mail" id="mail">nurlubek.tussupov@gmail.com</span>
+   <div class="cta">
+    <button class="btn" id="copy" type="button" data-i="cp">Copy email</button>
+    <a class="btn alt" href="mailto:nurlubek.tussupov@gmail.com" data-i="wr">Write an email</a>
+   </div>
+   <span id="copied" role="status"></span>
+   <div class="soc">
+    <a href="https://t.me/Nurla91" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3.5 2.8 10.8c-1 .4-1 1.6 0 1.9l4.6 1.5 1.8 5.6c.3.8 1.3 1 1.9.4l2.6-2.4 4.7 3.5c.7.5 1.7.1 1.9-.7L23 4.9c.2-1-.6-1.8-1.5-1.4Z" fill="#0b0b0b"/><path d="m9 14 9-7-7.4 8.6" fill="none" stroke="#ffd60a" stroke-width="1.6" stroke-linejoin="round"/></svg><span><small>Telegram</small>@Nurla91</span></a>
+    <a href="https://www.instagram.com/nurlubek91/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#0b0b0b" stroke-width="2.2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#0b0b0b" stroke-width="2.2"/><circle cx="17.3" cy="6.7" r="1.4" fill="#0b0b0b"/></svg><span><small>Instagram</small>nurlubek91</span></a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <span>© 2026 Nurlubek Tussupov · nurlubek.tussupov.com</span>
+ <a href="#top" data-i="top">Back to top</a>
+</footer>
+
+<script>
+{
+const D={
+ ru:{n1:"Услуги",n2:"Инструменты",n3:"Опыт",n4:"Блог",n5:"Контакты",
+  badge:"Открыт к проектам по автоматизации",role:"Senior QA Automation Engineer · Астана, Казахстан",
+  lead:"Создаю быстрые и надёжные автотесты для веб-приложений и API на Playwright (TypeScript и Python). Нужно автоматизировать регрессию? Давайте обсудим.",
+  c1:"Автоматизировать мой сайт/приложение",c2:"Мои инструменты",
+  f1:"Senior QA Engineer",f1s:"сейчас в DataArt",f2:"QA Lead",f2s:"опыт руководства QA в Kazpost Digital",f3:"Бакалавр IT + MBA",f3s:"Малайзия и США",
+  s_t:"Что я могу автоматизировать для вас",s_p:"Вы занимаетесь продуктом. Я беру на себя тесты, которые держат его в рабочем состоянии.",
+  t_t:"Инструменты",t_p:"Стек, с которым я работаю. Основные инструменты выделены жёлтым.",
+  e_t:"Опыт",ed_t:"Образование",
+  l_t:"Лаборатория автотестов",l_p:"Я буду брать публичные сайты и приложения, автоматизировать их тесты и выкладывать каждый проект здесь вместе с кодом и разбором.",l_s:"Скоро",
+  ct_t:"Хотите автоматизировать тесты?",ct_p:"Расскажите о вашем приложении или сервисе, и я предложу, что автоматизировать в первую очередь.",
+  cp:"Скопировать email",wr:"Написать письмо",top:"Наверх",ok:"Скопировано.",no:"Копирование заблокировано: выделите адрес выше.",now:"сейчас"},
+ kk:{n1:"Қызметтер",n2:"Құралдар",n3:"Тәжірибе",n4:"Блог",n5:"Байланыс",
+  badge:"Автоматтандыру жобаларына ашықпын",role:"Senior QA Automation Engineer · Астана, Қазақстан",
+  lead:"Playwright (TypeScript және Python) арқылы веб-қосымшалар мен API үшін жылдам әрі сенімді автотесттер жасаймын. Регрессияны автоматтандыру керек пе? Хабарласыңыз.",
+  c1:"Сайтымды/қосымшамды автоматтандыру",c2:"Құралдарым",
+  f1:"Senior QA Engineer",f1s:"қазір DataArt компаниясында",f2:"QA Lead",f2s:"Kazpost Digital-да QA командасын басқару тәжірибесі",f3:"IT бакалавры + MBA",f3s:"Малайзия және АҚШ",
+  s_t:"Сіз үшін не автоматтандыра аламын",s_p:"Сіз өніммен айналысасыз. Ал оның дұрыс жұмыс істеуін тексеретін тесттерді мен аламын.",
+  t_t:"Құралдар",t_p:"Мен жұмыс істейтін стек. Негізгі құралдарым сарымен белгіленген.",
+  e_t:"Тәжірибе",ed_t:"Білім",
+  l_t:"Автотест зертханасы",l_p:"Көпшілікке ашық сайттар мен қосымшаларды алып, олардың тесттерін автоматтандырамын және әр жобаны кодымен әрі талдауымен осында жариялаймын.",l_s:"Жақында",
+  ct_t:"Тесттеріңізді автоматтандырғыңыз келе ме?",ct_p:"Қосымшаңыз немесе сервисіңіз туралы айтып беріңіз, мен алдымен нені автоматтандыру керегін ұсынамын.",
+  cp:"Email-ді көшіру",wr:"Хат жазу",top:"Жоғарыға",ok:"Көшірілді.",no:"Көшіру бұғатталды: жоғарыдағы мекенжайды белгілеңіз.",now:"қазір"}
+};
+const EN={ok:"Copied to clipboard.",no:"Copy blocked: select the address above instead.",now:"now"};
+document.querySelectorAll('[data-i]').forEach(e=>EN[e.dataset.i]=e.textContent);
+D.en=EN;
+
+const ic={
+ ui:'<rect x="4" y="8" width="36" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M4 15h36" stroke="currentColor" stroke-width="3"/><path d="M14 26l5 5 10-10" stroke="#ffd60a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+ api:'<path d="M14 12l-9 10 9 10M30 12l9 10-9 10" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 8l-6 28" stroke="#ffd60a" stroke-width="4" stroke-linecap="round"/>',
+ ci:'<circle cx="10" cy="22" r="6" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="34" cy="22" r="6" fill="#ffd60a" stroke="currentColor" stroke-width="3"/><path d="M16 22h12" stroke="currentColor" stroke-width="3"/><path d="M10 16V8h24v8" stroke="currentColor" stroke-width="3" fill="none"/>',
+ reg:'<rect x="8" y="5" width="28" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 15h16M14 22h16M14 29h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="33" cy="33" r="7" fill="#ffd60a" stroke="currentColor" stroke-width="3"/>',
+ fix:'<path d="M8 32 L22 8 L36 32Z" fill="#ffd60a" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M22 17v7" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="22" cy="28" r="2" fill="currentColor"/>',
+ perf:'<path d="M6 32a16 16 0 0 1 32 0" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M22 32l9-12" stroke="#ffd60a" stroke-width="4.5" stroke-linecap="round"/><circle cx="22" cy="32" r="4" fill="currentColor"/>'
+};
+const SVC=[
+ {i:"ui",en:["End-to-end UI tests","Playwright suites for your critical user journeys, running across Chromium, Firefox and WebKit."],
+  ru:["E2E-тесты интерфейса","Наборы тестов на Playwright для ключевых пользовательских сценариев в Chromium, Firefox и WebKit."],
+  kk:["UI E2E тесттері","Негізгі пайдаланушы сценарийлеріне арналған Playwright тесттері: Chromium, Firefox және WebKit."]},
+ {i:"api",en:["API testing","Functional and contract checks for REST services, with test data set up through the API."],
+  ru:["Тестирование API","Функциональные и контрактные проверки REST-сервисов, подготовка тестовых данных через API."],
+  kk:["API тестілеу","REST сервистерін функционалдық және келісімшарттық тексеру, тест деректерін API арқылы дайындау."]},
+ {i:"ci",en:["CI/CD integration","Tests that run on every pull request in GitHub Actions or GitLab CI, with clear reports."],
+  ru:["Интеграция в CI/CD","Тесты на каждый pull request в GitHub Actions или GitLab CI с понятными отчётами."],
+  kk:["CI/CD интеграциясы","Әр pull request сайын GitHub Actions немесе GitLab CI-да іске қосылатын тесттер және түсінікті есептер."]},
+ {i:"reg",en:["Regression suite from scratch","Test plan, framework architecture with Page Object Model, and a stable suite your team can maintain."],
+  ru:["Регрессия с нуля","Тест-план, архитектура фреймворка на Page Object Model и стабильный набор тестов, который легко поддерживать."],
+  kk:["Регрессияны нөлден құру","Тест жоспары, Page Object Model негізіндегі фреймворк және командаңыз оңай қолдайтын тұрақты тесттер."]},
+ {i:"fix",en:["Flaky test rescue","An audit of your existing suite: find what makes tests flaky, speed up runs and cut maintenance."],
+  ru:["Лечение нестабильных тестов","Аудит текущих тестов: нахожу причины нестабильности, ускоряю прогоны и снижаю затраты на поддержку."],
+  kk:["Тұрақсыз тесттерді түзету","Бар тесттерді аудиттеу: тұрақсыздық себептерін табу, іске қосуды жылдамдату, қолдау шығынын азайту."]},
+ {i:"perf",en:["Performance checks","Load and response-time checks with k6 or JMeter before big releases."],
+  ru:["Проверки производительности","Нагрузочные проверки и замер времени отклика с k6 или JMeter перед крупными релизами."],
+  kk:["Өнімділікті тексеру","Ірі релиздер алдында k6 немесе JMeter арқылы жүктеме мен жауап уақытын тексеру."]}
+];
+const TG=[
+ {en:"UI automation",ru:"UI-автоматизация",kk:"UI автоматтандыру",t:["*Playwright (TypeScript)","*Playwright (Python)","Selenium WebDriver"]},
+ {en:"API testing",ru:"Тестирование API",kk:"API тестілеу",t:["*Playwright API testing","*Postman","Newman","Pytest + requests","Swagger / OpenAPI"]},
+ {en:"Languages",ru:"Языки",kk:"Тілдер",t:["*TypeScript","*Python","JavaScript","SQL"]},
+ {en:"Test frameworks",ru:"Тестовые фреймворки",kk:"Тест фреймворктері",t:["*Playwright Test","*Pytest","JUnit",{en:"Own test framework",ru:"Собственный тестовый фреймворк",kk:"Өз тест фреймворкім"}]},
+ {en:"Mobile",ru:"Мобильное тестирование",kk:"Мобильді тестілеу",t:["TestFlight","Android Studio","Xcode","Android emulators","iOS simulators","BrowserStack"]},
+ {en:"Performance",ru:"Производительность",kk:"Өнімділік",t:["k6","JMeter"]},
+ {en:"CI/CD and infrastructure",ru:"CI/CD и инфраструктура",kk:"CI/CD және инфрақұрылым",t:["*GitHub Actions","GitLab CI","Docker","Git"]},
+ {en:"Reporting and test management",ru:"Отчёты и управление тестами",kk:"Есептер және тест басқару",t:["*Allure","Jira","TestRail","Qase"]},
+ {en:"Debugging",ru:"Отладка",kk:"Жөндеу",t:["*Charles Proxy","Chrome DevTools","Kibana","PostgreSQL"]}
+];
+const EXP=[
+ {now:1,r:"Senior QA Engineer",c:"DataArt",en:"Current role. Client projects are under NDA.",ru:"Текущая роль. Клиентские проекты под NDA.",kk:"Қазіргі қызметім. Клиенттік жобалар NDA аясында."},
+ {r:"QA Lead",c:"Kazpost Digital",en:"Led quality assurance for digital services.",ru:"Руководил обеспечением качества цифровых сервисов.",kk:"Цифрлық сервистердің сапасын қамтамасыз етуді басқардым."},
+ {r:"QA Engineer",c:"KazTemirTrans",en:"Tested the company's software systems.",ru:"Тестировал программные системы компании.",kk:"Компанияның бағдарламалық жүйелерін тестіледім."}
+];
+const EDU=[
+ {d:{en:"Bachelor's in IT",ru:"Бакалавр IT",kk:"IT бакалавры"},s:{en:"Limkokwing University of Creative Technology, Malaysia",ru:"Limkokwing University of Creative Technology, Малайзия",kk:"Limkokwing University of Creative Technology, Малайзия"}},
+ {d:{en:"MBA",ru:"MBA",kk:"MBA"},s:{en:"American InterContinental University, Houston, Texas, USA",ru:"American InterContinental University, Хьюстон, Техас, США",kk:"American InterContinental University, Хьюстон, Техас, АҚШ"}}
+];
+const STEPS={en:["Pick a public website","Plan the tests","Automate with Playwright","Publish the code and write-up"],
+ ru:["Выбираю публичный сайт","Планирую тесты","Автоматизирую на Playwright","Публикую код и статью"],
+ kk:["Ашық сайтты таңдау","Тесттерді жоспарлау","Playwright арқылы автоматтандыру","Код пен мақаланы жариялау"]};
+
+const $=id=>document.getElementById(id);
+let L='en';
+function render(l){
+ L=l;const d=D[l];
+ document.documentElement.lang=l==='kk'?'kk':l;
+ document.querySelectorAll('[data-i]').forEach(e=>{const v=d[e.dataset.i];if(v)e.textContent=v});
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ $('svc').innerHTML=SVC.map(s=>`<article><svg viewBox="0 0 44 44" aria-hidden="true">${ic[s.i]}</svg><h3>${s[l][0]}</h3><p>${s[l][1]}</p></article>`).join('');
+ $('tg').innerHTML=TG.map(g=>`<div><h3>${g[l]}</h3><ul class="chips">${g.t.map(t=>typeof t==='object'?`<li>${t[l]}</li>`:t[0]==='*'?`<li class="key">${t.slice(1)}</li>`:`<li>${t}</li>`).join('')}</ul></div>`).join('');
+ $('tl').innerHTML=EXP.map(x=>`<li class="${x.now?'now':''}"><h3>${x.r}${x.now?`<span class="now-tag">${d.now}</span>`:''}</h3><div class="co">${x.c}</div><p>${x[l]}</p></li>`).join('');
+ $('edu').innerHTML=EDU.map(x=>`<article><b>${x.d[l]}</b><p>${x.s[l]}</p></article>`).join('');
+ $('steps').innerHTML=STEPS[l].map(s=>`<li>${s}</li>`).join('');
+ $('copied').textContent='';
+ try{localStorage.setItem('lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>render(b.dataset.l)));
+let start='en';
+try{const s=localStorage.getItem('lang');if(D[s])start=s}catch(e){}
+render(start);
+
+$('copy').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText($('mail').textContent);$('copied').textContent=D[L].ok}
+ catch(e){$('copied').textContent=D[L].no}
+});
+}
+</script>
+</body>
+</html>
